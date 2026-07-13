@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Áudio Digital para Sistemas Multimídia</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <!-- "Browser" é a parte do navegador real, então começamos em HEADER -->
+
+  <header class="site-header">
+    <div class="top-bar">
+      <div class="logo">Áudio Multimídia</div>
+
+      <nav class="main-nav" id="main-nav">
+        <a href="#hero">início</a>
+        <a href="#sobre">sobre</a>
+        <a href="#conceitos">conceitos</a>
+        <a href="#amostragem">amostragem</a>
+        <a href="#formatos">formatos</a>
+        <a href="#audio-midi">áudio x midi</a>
+        <a href="#quiz">quiz</a>
+      </nav>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO IMAGE + CALL TO ACTION -->
+  <section class="hero" id="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-tag">Protótipo Educacional</p>
+      
+    <div class="LogoDecorado">
+  <button class="button">
+    <span class="actual-text">&nbsp;Áudio digital para sistemas multimídia&nbsp;</span>
+    <span aria-hidden="true" class="hover-text">&nbsp;Áudio digital para sistemas multimídia&nbsp;</span>
+  </button>
+  </div>
+      <p class="hero-subtitle">
+        Entenda como o som é transformado em dados, armazenado, processado e
+        utilizado em jogos, vídeos, aplicativos e muito mais.
+      </p>
+      <button class="cta-btn" id="cta-btn">
+        começar o conteúdo
+      </button>
+    </div>
+    </div>
+  </section>
+  
+
+
+  <!-- CAROUSEL / SLIDER -->
+  <section class="carousel-section">
+    <div class="carousel-header">
+      <h2>Módulos do conteúdo</h2>
+      <p>Use as setas para navegar entre os tópicos principais.</p>
+    </div>
+
+    <div class="carousel">
+      <button class="carousel-arrow" id="carousel-prev" aria-label="Slide anterior">
+        ‹
+      </button>
+
+      <div class="carousel-window">
+        <div class="carousel-track" id="carousel-track">
+          <!-- Slides -->
+          <div class="carousel-slide" data-target="#conceitos">
+            <h3>Conceitos básicos</h3>
+            <p>O que é som, áudio digital e por que precisamos converter o analógico.</p>
+          </div>
+          <div class="carousel-slide" data-target="#amostragem">
+            <h3>Amostragem e quantização</h3>
+            <p>Como o som é “fatiado” no tempo e convertido em números.</p>
+          </div>
+          <div class="carousel-slide" data-target="#formatos">
+            <h3>Formatos de áudio</h3>
+            <p>Diferenças entre WAV, MP3 e outros formatos digitais.</p>
+          </div>
+          <div class="carousel-slide" data-target="#audio-midi">
+            <h3>Áudio x Música MIDI</h3>
+            <p>Gravação de som versus instruções musicais.</p>
+          </div>
+          <div class="carousel-slide" data-target="#aplicacoes">
+            <h3>Aplicações em multimídia</h3>
+            <p>Como o áudio é usado em jogos, filmes, apps e acessibilidade.</p>
+          </div>
+          <div class="carousel-slide" data-target="#quiz">
+            <h3>Quiz</h3>
+            <p>Teste seus conhecimentos sobre áudio digital.</p>
+          </div>
+        </div>
+      </div>
+
+      <button class="carousel-arrow" id="carousel-next" aria-label="Próximo slide">
+        ›
+      </button>
+    </div>
+
+    <div class="carousel-dots" id="carousel-dots"></div>
+  </section>
+
+  <!-- BODY (CONTEÚDO) e SIDEBAR -->
+  <main class="page-layout">
+    <!-- CONTEÚDO PRINCIPAL -->
+    <section class="body-content" id="sobre">
+      <article class="content-block">
+        <h2>Visão geral</h2>
+        <p>
+          Este protótipo apresenta os principais conceitos de
+          <strong>áudio digital</strong> aplicado a
+          <strong>sistemas multimídia</strong>. O usuário pode navegar
+          livremente entre os módulos pelo menu, pelo carrossel, pela sidebar
+          ou pelos cards abaixo (navegação não-linear).
+        </p>
+        <p>
+          São utilizados seis tipos de mídia diferentes:
+        </p>
+        <ul>
+          <li>Imagem matricial (fotografia);</li>
+          <li>Imagem vetorial (diagrama SVG);</li>
+          <li>Áudio digitalizado (narração em MP3);</li>
+          <li>Música em MIDI;</li>
+          <li>Vídeo em MP4;</li>
+          <li>Animações em CSS (ondas sonoras / amostras).</li>
+        </ul>
+      </article>
+
+      <!-- CARDS (resumo dos módulos) -->
+      <section class="cards-section" id="modulos">
+        <h2>Resumo dos módulos</h2>
+        <div class="cards-grid">
+          <article class="card" data-target="#conceitos">
+            <h3>Conceitos básicos</h3>
+            <p>Som, áudio digital e representação numérica.</p>
+          </article>
+          <article class="card" data-target="#amostragem">
+            <h3>Amostragem</h3>
+            <p>Frequência de amostragem e qualidade de áudio.</p>
+          </article>
+          <article class="card" data-target="#formatos">
+            <h3>Formatos</h3>
+            <p>Arquivos de áudio e compressão com ou sem perdas.</p>
+          </article>
+          <article class="card" data-target="#audio-midi">
+            <h3>Áudio x MIDI</h3>
+            <p>Gravação real vs. instruções musicais.</p>
+          </article>
+          <article class="card" data-target="#aplicacoes">
+            <h3>Aplicações</h3>
+            <p>Uso de áudio em jogos, vídeos, apps e acessibilidade.</p>
+          </article>
+          <article class="card" data-target="#quiz">
+            <h3>Quiz</h3>
+            <p>Verifique o quanto aprendeu sobre o conteúdo.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- SEÇÕES DETALHADAS (cada uma é como um "artigo" do body) -->
+
+      <!-- CONCEITOS BÁSICOS -->
+      <article class="content-block" id="conceitos">
+        <h2>Conceitos básicos de som e áudio digital</h2>
+
+        <div class="two-columns">
+          <div>
+            <p>
+              O <strong>som</strong> é uma onda mecânica que se propaga em um
+              meio material (como o ar). Para que computadores possam
+              armazenar, processar e reproduzir som, é necessário convertê-lo
+              em uma representação <strong>digital</strong>.
+            </p>
+            <p>
+              No áudio digital, a variação da pressão sonora ao longo do
+              tempo é representada por uma sequência de valores numéricos.
+              Essa conversão envolve as etapas de amostragem e quantização.
+            </p>
+          </div>
+
+          <div class="media-box">
+            <h3>Imagem matricial (fotografia)</h3>
+            <img
+              src="midias/microfoneIMG.jpg"
+              alt="Fotografia de um microfone"
+            />
+            <p class="caption">
+              Exemplo de imagem matricial utilizada no protótipo.
+            </p>
+          </div>
+        </div>
+
+        <div class="two-columns">
+          <div class="media-box">
+            <h3>Imagem vetorial (onda sonora)</h3>
+            <img src="midias/OndaSonoraIMG.png" alt="Diagrama vetorial de uma onda" />
+            <p class="caption">
+              Imagem vetorial em SVG. Vetores podem ser redimensionados sem
+              perda de qualidade.
+            </p>
+          </div>
+
+          
+          <div class="media-box">
+            <h3>Áudio digitalizado (narração)</h3>
+            <audio controls>
+              <source src="midias/Audio narração.opus" type="audio/mpeg" />
+              Seu navegador não suporta o elemento de áudio.
+            </audio>
+            <p class="caption">
+              Exemplo de áudio digitalizado em formato MP3.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- AMOSTRAGEM E QUANTIZAÇÃO -->
+      <article class="content-block" id="amostragem">
+        <h2>Amostragem e quantização</h2>
+
+        <p>
+          Para digitalizar o áudio, o sinal analógico é medido em intervalos
+          regulares de tempo. Esse processo é chamado de
+          <strong>amostragem</strong>. A frequência de amostragem é a
+          quantidade de amostras coletadas por segundo (por exemplo,
+          44,1 kHz).
+        </p>
+        <p>
+          Depois, cada amostra recebe um valor dentro de um conjunto finito
+          de níveis. Essa etapa é chamada de <strong>quantização</strong> e
+          está relacionada ao número de bits (8, 16, 24 bits etc.).
+        </p>
+
+        <div class="two-columns">
+          <div class="media-box">
+            <h3>Animação das amostras</h3>
+            <div class="samples-animation">
+              <div class="sample-bar"></div>
+              <div class="sample-bar"></div>
+              <div class="sample-bar"></div>
+              <div class="sample-bar"></div>
+              <div class="sample-bar"></div>
+              <div class="sample-bar"></div>
+              <div class="sample-bar"></div>
+            </div>
+            <p class="caption">
+              Animação em CSS ilustrando amostras variando ao longo do tempo.
+              (Esta animação conta como uma das mídias do protótipo.)
+            </p>
+          </div>
+
+          <div>
+            <p>
+              Uma frequência de amostragem maior permite representar melhor os
+              detalhes da onda sonora, mas também aumenta o tamanho do
+              arquivo. Da mesma forma, mais bits de quantização (por exemplo,
+              24 em vez de 8) permitem mais níveis de amplitude e reduzem
+              distorções de arredondamento.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- FORMATOS DE ÁUDIO -->
+      <article class="content-block" id="formatos">
+        <h2>Formatos de áudio digital</h2>
+
+        <p>
+          Existem diversos formatos de arquivos de áudio, cada um com
+          características específicas de qualidade, compressão e uso.
+        </p>
+
+        <ul>
+          <li>
+            <strong>WAV:</strong> formato comumente utilizado sem compressão
+            (ou com compressão leve), mantendo alta fidelidade.
+          </li>
+          <li>
+            <strong>MP3:</strong> formato comprimido com perdas (lossy),
+            reduz o tamanho do arquivo descartando partes menos perceptíveis
+            do som.
+          </li>
+          <li>
+            <strong>OGG/AAC:</strong> formatos comprimidos modernos, muito
+            usados em streaming e dispositivos móveis.
+          </li>
+        </ul>
+
+        <p>
+          A escolha do formato depende do equilíbrio desejado entre
+          <em>qualidade</em> e <em>tamanho do arquivo</em>.
+        </p>
+      </article>
+
+      <!-- ÁUDIO X MÚSICA MIDI -->
+      <article class="content-block" id="audio-midi">
+        <h2>Áudio digitalizado x música em MIDI</h2>
+
+        <div class="two-columns">
+          <div class="media-box">
+            <h3>Áudio digitalizado</h3>
+            <p>
+              No áudio digitalizado (como um arquivo WAV ou MP3) o arquivo
+              armazena diretamente a forma de onda resultante da gravação de
+              voz, instrumentos ou ambiente.
+            </p>
+            <audio controls>
+              <source src="midias/calming-rain-257596.mp3" type="audio/mpeg" />
+              Seu navegador não suporta o elemento de áudio.
+            
+            <p class="caption">
+              Exemplo genérico de áudio digitalizado.
+            </p>
+          </div>
+              
+          <!--MIDI QUE NÂO RODA-->
+              
+              
+            <!--        
+          <div class="media-box">
+            <h3>Música em MIDI</h3>
+            <p>
+              Arquivos <strong>MIDI</strong> não armazenam a gravação do som
+              em si, e sim comandos (notas, duração, intensidade) para que um
+              sintetizador produza o áudio.
+            </p>
+            <audio controls>
+              <source src="midias/Pirates of the Caribbean - He's a Pirate (3).mid" type="audio/midi" />
+              Seu navegador pode não reproduzir MIDI diretamente.
+            </audio>
+            <p class="caption">
+              Exemplo de música em MIDI (melodia simples).
+            </p>
+          </div>
+        </div>
+          -->
+
+          <div class="media-box">
+            <h3>Música em MIDI</h3>
+            <p>
+              Arquivos <strong>MIDI</strong> não armazenam a gravação do som
+              em si, e sim comandos (notas, duração, intensidade) para que um
+              sintetizador produza o áudio.
+            </p>
+            <audio controls>
+              <source src="midias/Nightcore_-_Hes_A_Pirate_Pirates_Of_The_Caribbean_Theme_Song_(mp3.pm).mp3" type="audio/mp3" />
+              Seu navegador pode não reproduzir MIDI diretamente.
+            </audio>
+            <p class="caption">
+              Exemplo de música em MIDI (melodia simples).
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- APLICAÇÕES EM MULTIMÍDIA -->
+      <article class="content-block" id="aplicacoes">
+        <h2>Aplicações de áudio em sistemas multimídia</h2>
+
+        <p>
+          O áudio está presente em praticamente todos os tipos de sistemas
+          multimídia:
+        </p>
+
+        <ul>
+          <li>Jogos digitais (efeitos sonoros, trilhas, diálogos);</li>
+          <li>Filmes e animações (dublagem, efeitos e trilha sonora);</li>
+          <li>Aplicativos educacionais (narração e feedback sonoro);</li>
+          <li>Sistemas de acessibilidade (leitores de tela e avisos);</li>
+          <li>Aplicativos de comunicação (chamadas de voz e vídeo).</li>
+        </ul>
+
+        <div class="two-columns">
+          <div class="media-box">
+            <h3>Exemplo em vídeo</h3>
+            <video controls>
+              <source src="midias/Puckie.mp4" type="video/mp4" />
+              Seu navegador não suporta o elemento de vídeo.
+            </video>
+            <p class="caption">
+              Exemplo de vídeo utilizando áudio em um contexto multimídia.
+            </p>
+          </div>
+
+          <div>
+            <p>
+              Em sistemas interativos, o áudio é responsável por reforçar
+              ações, indicar estados (sucesso, erro, alertas) e tornar a
+              experiência mais envolvente. Também é elemento fundamental para
+              inclusão de pessoas com deficiência visual.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- QUIZ -->
+      <article class="content-block" id="quiz">
+        <h2>Quiz: Áudio digital para sistemas multimídia</h2>
+        <p>
+          Clique em <strong>Iniciar quiz</strong> para sortear 5 perguntas de
+          uma base com 15 questões. Ao final, você verá o número de acertos e
+          o percentual de desempenho.
+        </p>
+
+        <button class="cta-btn quiz-start" id="btn-iniciar-quiz">
+          iniciar quiz
+        </button>
+
+        <form id="quiz-form" class="quiz-form"></form>
+
+        <div id="quiz-resultado" class="quiz-resultado"></div>
+      </article>
+    </section>
+
+    <!-- SONS DO QUIZ -->
+<audio id="som-acerto" src="midias/acerto.mp3.mp3"></audio>
+<audio id="som-erro" src="midias/erro.mp3.mp3"></audio>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="sidebar-box">
+        <h3>Atalhos rápidos</h3>
+        <ul>
+          <li><a href="#conceitos">Conceitos básicos</a></li>
+          <li><a href="#amostragem">Amostragem e quantização</a></li>
+          <li><a href="#formatos">Formatos de áudio</a></li>
+          <li><a href="#audio-midi">Áudio x MIDI</a></li>
+          <li><a href="#aplicacoes">Aplicações</a></li>
+          <li><a href="#quiz">Quiz</a></li>
+        </ul>
+      </div>
+
+      <div class="sidebar-box">
+        <h3>Curiosidade</h3>
+        <p>
+          A taxa de amostragem de 44,1 kHz foi escolhida no CD de áudio porque
+          permite representar frequências audíveis de até cerca de 22 kHz,
+          seguindo o Teorema de Nyquist.
+        </p>
+        <br>
+        <p>
+          No campo da multimídia, há curiosidades igualmente surpreendentes. 
+          Por exemplo, as telas de cinema não são totalmente brancas, 
+          mas levemente prateadas para aumentar o brilho do projetor.
+        </p>
+        <br>
+        <p>
+          Nos videogames, muitos efeitos sonoros são gerados de forma procedural, 
+          ou seja, criados pelo próprio sistema do jogo em tempo real, 
+          em vez de serem todos gravados. Já no cinema, 
+          grande parte dos efeitos sonoros clássicos não representa fielmente o objeto real: tiros, socos, 
+          fogo e espadas são produzidos com objetos totalmente diferentes, como madeira, 
+          melancias ou plástico sendo amassado.
+        </p>
+        <br>
+        <p>
+          Serviços de streaming nunca entregam o áudio original completo. 
+          Mesmo no modo de melhor qualidade, plataformas como YouTube ou Spotify 
+          fazem compressão pesada para reduzir o consumo de dados.
+        </p>
+      </div>
+    </aside>
+  </main>
+
+<!--Lua Decorativa-->
+<div class="LuaDecorativa">
+  <div class="content">
+   <div class="planet">
+      <div class="ring"></div>
+         <div class="cover-ring"></div>
+      <div class="spots">
+         <span></span>
+         <span></span>
+         <span></span>
+         <span></span>
+         <span></span>
+         <span></span>
+         <span></span>
+
+      </div>
+   </div>
+</div>
+</div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" id="contato-footer">
+    <div class="footer-columns">
+      <div>
+        <h4>Contato</h4>
+        <p>Protótipo acadêmico de áudio digital para sistemas multimídia.</p>
+      </div>
+      <div>
+        <h4>Conteúdo</h4>
+        <p>Conceitos de som, digitalização, formatos, MIDI, aplicações e quiz.</p>
+      </div>
+      <div>
+        <h4>Créditos</h4>
+        <p>Arthur Farias</p>
+        <p>Felipe Andrey</p>
+        <p>Murilo Monteiro</p>
+      </div>
+    </div>
+    <p class="footer-bottom">
+      © 2025 · Protótipo de Áudio Digital
+    </p>
+  </footer>
+</body>
+</html>
